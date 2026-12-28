@@ -1,0 +1,53 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: banner
+        label: Banner image
+        type: image
+      - name: link
+        label: Project link
+        type: string
+      - name: text
+        label: Description (up to 100 words)
+        type: text
+
+  - name: posts
+    label: Blog posts
+    type: file
+    path: content/posts.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+      - name: banner
+        label: Banner image
+        type: image
+      - name: text
+        label: Post text (up to 100 words)
+        type: text
+      - name: photos
+        label: Photos (up to 3)
+        type: image
+        options:
+          multiple:
+            max: 3
+          unique: true

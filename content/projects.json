@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Personal RAG Assistant",
+    "banner": "",
+    "link": "https://github.com/KovidhN/personal-rag-bot",
+    "text": "A retrieval-augmented system for question answering and summarisation over PDFs, built with FAISS and Sentence Transformers. Cleans noisy documents for accurate retrieval, labels answer confidence to limit hallucinations, and runs in an interactive Streamlit UI."
+  },
+  {
+    "title": "Explainable AI Model: CYGAL",
+    "banner": "",
+    "link": "https://github.com/KovidhN/EDA-",
+    "text": "A machine learning model in Python and Scikit-learn, focused on interpretability. Uses explainable AI techniques to show which features drive decisions and turns predictions into visual insights. In development."
+  },
+  {
+    "title": "Expense Tracker (ETA)",
+    "banner": "",
+    "link": "https://ite-expenses-app-a5sq-dualite.netlify.app/",
+    "text": "A full-stack expense tracker in TypeScript with a Supabase and PostgreSQL backend, integrated authentication, real-time data and per-user expense categories."
+  }
+]

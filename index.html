@@ -3,28 +3,90 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Kovidh Nougain — AI &amp; Data Science Portfolio</title>
+    <title>Kovidh Nougain | AI Enthusiast</title>
     <meta
       name="description"
-      content="Portfolio of Kovidh Nougain, final-year B.Tech student in AI and Data Science working on speech AI, RAG systems, and explainable machine learning."
+      content="a final-year AI and Data Science student in Delhi NCR and an AI intern building speech recognition, translation and RAG systems."
     />
-    <meta property="og:title" content="Kovidh Nougain — AI &amp; Data Science Portfolio" />
+    <link rel="canonical" href="https://portfolio-rose-rho-95.vercel.app/" />
+    <meta property="og:title" content="Kovidh Nougain | AI Enthusiast" />
     <meta
       property="og:description"
-      content="Final-year B.Tech, AI and Data Science. Speech AI, RAG and explainable ML."
+      content="a final-year AI and Data Science student in Delhi NCR and an AI intern building speech recognition, translation and RAG systems."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/me.png" />
+    <meta property="og:url" content="https://portfolio-rose-rho-95.vercel.app/" />
+    <meta property="og:image" content="https://portfolio-rose-rho-95.vercel.app/assets/me.png" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kovidh Nougain | AI Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="a final-year AI and Data Science student in Delhi NCR and an AI intern building speech recognition, translation and RAG systems."
+    />
+    <meta name="twitter:image" content="https://portfolio-rose-rho-95.vercel.app/assets/me.png" />
     <link rel="icon" type="image/png" href="assets/face.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kovidh Nougain",
+        "url": "https://portfolio-rose-rho-95.vercel.app/",
+        "image": "https://portfolio-rose-rho-95.vercel.app/assets/me.png",
+        "jobTitle": "AI Intern",
+        "description": "a final-year AI and Data Science student in Delhi NCR and an AI intern building speech recognition, translation and RAG systems.",
+        "email": "mailto:kovidhnougain@gmail.com",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "BIG Language Solutions"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Delhi Technical Campus (GGSIPU)"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kovidh-nougain-bab68a1b0/",
+          "https://github.com/KovidhN"
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        var r = document.documentElement;
+        try {
+          if (sessionStorage.getItem('kn-intro-seen') === '1' || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            r.classList.add('skip-intro');
+          }
+          var saved = Number(localStorage.getItem('kn-theme'));
+          if (!Number.isNaN(saved) && saved >= 0 && saved <= 100) {
+            var dark = saved > 50;
+            var bgd = dark ? 64 + ((saved - 51) / 49) * 36 : (saved / 50) * 38;
+            r.style.setProperty('--d', saved + '%');
+            r.style.setProperty('--bgd', bgd.toFixed(1) + '%');
+            r.style.setProperty('--topd', dark ? saved + '%' : '0%');
+            r.classList.toggle('d', dark);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Source+Sans+3&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Source+Sans+3&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div id="intro" aria-hidden="true">
+    <a class="skip-link" href="#about">Skip to content</a>
+    <div id="intro" role="button" aria-label="Skip intro" tabindex="0">
       <i style="background-color: #6680d0; --n: 0"></i
       ><i style="background-color: #111; --n: 1"></i
       ><i style="background-color: #f5c36a; --n: 2"></i
@@ -38,7 +100,7 @@
       <div class="links">
         <a href="#about">about</a><a href="#projects">projects</a
         ><a href="#experience">experience</a
-        ><a href="#achievements">achievements</a><a href="#stories">blog</a><a href="#contact">contact</a>
+        ><a href="#achievements">achievements</a><!-- BLOG-NAV:START --><!-- BLOG-NAV:END --><a href="#contact">contact</a>
       </div>
       <input
         id="t"
@@ -57,11 +119,47 @@
         </p>
         <p><a href="assets/Kovidh_Nougain_CV.pdf" download="Kovidh_Nougain_CV.pdf">Download CV</a></p>
       </div>
-      <div class="photo"><img src="assets/me.png" alt="Portrait of Kovidh Nougain"></div>
+      <div class="photo"><img src="assets/me.png" width="413" height="474" decoding="async" fetchpriority="high" alt="Portrait of Kovidh Nougain"></div>
       <div style="background: #000; padding: 0"></div>
     </header>
     <main>
-    <section id="about"><h2 class="band tex blue">About</h2><div class="in"><p>Final-year AI and Data Science student working on speech technology, retrieval systems and explainable machine learning.</p><article><span>2023–27</span><div><h3>B.Tech, AI and Data Science</h3><p>GGSIPU · CGPA 9.10 (till Sem 6)</p></div></article><article><span>Code</span><div><h3>Python, SQL</h3><p>Pandas, NumPy, Matplotlib, Seaborn, Plotly</p></div></article><article><span>ML</span><div><h3>Scikit-learn, NLP, RAG, ASR, Speech AI</h3><p>SHAP/LIME, model evaluation, LLM red teaming</p></div></article><article><span>Tools</span><div><h3>Git, FastAPI, Supabase, PostgreSQL</h3><p></p></div></article></div></section><section id="projects"><h2 class="band tex gold">Projects</h2><div class="rail" id="rail"></div></section><section id="experience"><h2 class="band tex blue">Experience</h2><div class="in"><h3>Official</h3><article><span>Jun 2026 – now</span><div><h3>AI Intern, BIG Language Solutions</h3><p>ASR and speech-to-speech translation with annotated datasets; proofs of concept, applied research and documentation.</p></div></article><article><span>Jan–Mar 2025</span><div><h3>Student Intern, Learnex</h3><p>Machine learning internship: data preprocessing, model evaluation and documentation.</p></div></article><h3>Leadership and clubs</h3><article><span>May 2024 – now</span><div><h3>Vice Chairperson, ACM-DTC Student Chapter</h3><p></p></div></article><article><span>Jan 2024 – now</span><div><h3>Core Member, The ACE</h3><p></p></div></article><article><span>2023–24</span><div><h3>Deputy Head Boy, S.D. Public School</h3><p></p></div></article></div></section><section id="achievements"><h2 class="band tex gold">Achievements</h2><div class="in"><article><span>2025</span><div><h3>Winner, CodeIgniter</h3><p>ML and DSA competition, 150+ participants</p></div></article><article><span>Cert.</span><div><h3>Machine Learning</h3><p>Learnex</p></div></article><article><span>Cert.</span><div><h3>German Language A1</h3><p>Goethe Institute</p></div></article></div></section><section id="stories"><h2 class="band tex blue">Blog</h2><div class="rail" id="blog"></div></section><section id="contact"><h2 class="band tex gold">Contact</h2><div class="in"><p>Open to roles and higher studies.</p><p class="icons"><a class="ic" href="https://www.linkedin.com/in/kovidh-nougain-bab68a1b0/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a><a class="ic" href="https://github.com/KovidhN" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a><a class="ic" href="mailto:kovidhnougain@gmail.com" aria-label="Email" title="Email" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg></a></p><p>kovidhnougain@gmail.com</p></div></section>
+    <section id="about"><h2 class="band tex blue">About</h2><div class="in"><p>I'm a final-year B.Tech student in AI and Data Science at Delhi Technical Campus (GGSIPU). As an AI intern at BIG Language Solutions, I work on speech recognition and speech-to-speech translation. I've also built a PDF-based RAG assistant and work on explainable machine learning. I'm looking for AI/ML roles and plan to pursue a master's in the field.</p><article><span>2023–27</span><div><h3>B.Tech, AI and Data Science</h3><p>GGSIPU · CGPA 9.10 (till Sem 6)</p></div></article><article><span>Code</span><div><h3>Python, SQL</h3><p>Pandas, NumPy, Matplotlib, Seaborn, Plotly</p></div></article><article><span>ML</span><div><h3>Scikit-learn, NLP, RAG, ASR, Speech AI</h3><p>SHAP/LIME, model evaluation, LLM red teaming</p></div></article><article><span>Tools</span><div><h3>Git, FastAPI, Supabase, PostgreSQL</h3><p></p></div></article></div></section>
+    <section id="projects"><h2 class="band tex gold">Projects</h2><div class="rail-wrap"><button class="rail-btn prev" type="button" aria-label="Scroll projects left" data-target="rail">‹</button><div class="rail" id="rail"><!-- PROJECTS:START -->
+          <article class="card" data-kind="project" data-idx="0">
+            <button class="card-open" type="button" aria-label="Open details for Personal RAG Assistant">
+              <div class="ban tex blue" aria-hidden="true"></div>
+              <h3>Personal RAG Assistant</h3>
+            </button>
+            
+            <p class="card-desc">A retrieval-augmented system for question answering and summarisation over PDFs, built with FAISS and Sentence Transformers. Cleans noisy documents for accurate retrieval, labels answer confidence to limit hallucinations, and runs in an interactive Streamlit UI.</p>
+            
+            <a class="card-link" href="https://github.com/KovidhN/personal-rag-bot" target="_blank" rel="noopener">View project</a>
+          </article>
+          <article class="card" data-kind="project" data-idx="1">
+            <button class="card-open" type="button" aria-label="Open details for Explainable AI Model: CYGAL">
+              <div class="ban tex gold" aria-hidden="true"></div>
+              <h3>Explainable AI Model: CYGAL</h3>
+            </button>
+            
+            <p class="card-desc">A machine learning model in Python and Scikit-learn, focused on interpretability. Uses explainable AI techniques to show which features drive decisions and turns predictions into visual insights. In development.</p>
+            
+            <a class="card-link" href="https://github.com/KovidhN/EDA-" target="_blank" rel="noopener">View project</a>
+          </article>
+          <article class="card" data-kind="project" data-idx="2">
+            <button class="card-open" type="button" aria-label="Open details for Expense Tracker (ETA)">
+              <div class="ban tex blue" aria-hidden="true"></div>
+              <h3>Expense Tracker (ETA)</h3>
+            </button>
+            
+            <p class="card-desc">A full-stack expense tracker in TypeScript with a Supabase and PostgreSQL backend, integrated authentication, real-time data and per-user expense categories.</p>
+            
+            <a class="card-link" href="https://ite-expenses-app-a5sq-dualite.netlify.app/" target="_blank" rel="noopener">View project</a>
+          </article>
+          <!-- PROJECTS:END --></div><button class="rail-btn next" type="button" aria-label="Scroll projects right" data-target="rail">›</button></div></section>
+    <section id="experience"><h2 class="band tex blue">Experience</h2><div class="in"><h3>Official</h3><article><span>Jun 2026 – now</span><div><h3>AI Intern, BIG Language Solutions</h3><p>ASR and speech-to-speech translation with annotated datasets; proofs of concept, applied research and documentation.</p></div></article><article><span>Jan–Mar 2025</span><div><h3>Student Intern, Learnex</h3><p>Machine learning internship: data preprocessing, model evaluation and documentation.</p></div></article><h3>Leadership and clubs</h3><article><span>May 2024 – now</span><div><h3>Vice Chairperson, ACM-DTC Student Chapter</h3><p></p></div></article><article><span></span><div><h3>Local Network Organizer</h3><p></p></div></article><article><span>2023–24</span><div><h3>Deputy Head Boy, S.D. Public School</h3><p></p></div></article></div></section>
+    <section id="achievements"><h2 class="band tex gold">Achievements</h2><div class="in"><article><span>2025</span><div><h3>Winner, CodeIgniter</h3><p>ML and DSA competition, 150+ participants</p></div></article><article><span>Cert.</span><div><h3>Machine Learning</h3><p>Learnex</p></div></article><article><span>Cert.</span><div><h3>German Language A1</h3><p>Goethe Institute</p></div></article></div></section>
+    <!-- BLOG-SECTION:START --><!-- BLOG-SECTION:END -->
+    <section id="contact"><h2 class="band tex gold">Contact</h2><div class="in"><p>Open to roles and higher studies.</p><p class="icons"><a class="ic" href="https://www.linkedin.com/in/kovidh-nougain-bab68a1b0/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a><a class="ic" href="https://github.com/KovidhN" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a><a class="ic" href="mailto:kovidhnougain@gmail.com" aria-label="Email" title="Email" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg></a></p><p>kovidhnougain@gmail.com</p></div></section>
     </main>
     <footer class="credit">
       <p>
@@ -81,12 +179,12 @@
         >.
       </p>
     </footer>
-    <button id="m" aria-label="Play title track" aria-pressed="false">♪</button
-    ><audio id="a" src="assets/theme.mp3" loop preload="auto"></audio>
-    <dialog id="lb" aria-label="Photo lightbox"><button id="lx" aria-label="Close photo">×</button><img id="li" alt=""><button id="nx">Next ›</button></dialog><dialog id="d" aria-label="Details">
-      <button id="x" aria-label="Close dialog">×</button>
+    <button id="m" type="button" aria-label="Play title track" aria-pressed="false">♪</button
+    ><audio id="a" data-src="assets/theme.mp3" loop preload="none"></audio>
+    <dialog id="lb" aria-label="Photo lightbox"><button id="lx" type="button" aria-label="Close photo">×</button><img id="li" alt="" loading="lazy" decoding="async"><button id="nx" type="button">Next ›</button></dialog><dialog id="d" aria-label="Details">
+      <button id="x" type="button" aria-label="Close dialog">×</button>
       <div id="db"></div>
     </dialog>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>

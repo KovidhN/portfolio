@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-rose-rho-95.vercel.app/sitemap.xml

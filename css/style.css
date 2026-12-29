@@ -296,7 +296,7 @@ section {
   scroll-padding: 0 5vw;
 }
 .card {
-  flex: 0 0 min(280px, 78vw);
+  flex: 0 0 min(290px, 80vw);
   scroll-snap-align: start;
   display: flex;
   flex-direction: column;
@@ -307,19 +307,117 @@ section {
   color: var(--fg);
   border: 3px solid var(--fg);
   font: inherit;
-  cursor: pointer;
   transition: transform 0.25s;
 }
 .card:hover,
-.card:focus-visible {
+.card:focus-within {
   transform: translateY(-6px) rotate(-1deg);
+}
+.card-open {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 .card .ban {
   flex: none;
   height: 150px;
+  overflow: hidden;
+}
+.ban img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 .card h3 {
-  margin: 12px 14px;
+  margin: 12px 14px 6px;
+}
+.card-date {
+  display: block;
+  margin: 0 14px 4px;
+  font-size: 0.85rem;
+}
+.card-desc {
+  margin: 0 14px 12px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card-link {
+  margin: auto 14px 14px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  align-self: flex-start;
+}
+.rail-wrap {
+  position: relative;
+}
+.rail-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-60%);
+  z-index: 4;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  border: 3px solid var(--gold);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.rail-btn.prev {
+  left: 12px;
+}
+.rail-btn.next {
+  right: 12px;
+}
+.rail-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.rail-btn[hidden] {
+  display: none;
+}
+@media (max-width: 840px) {
+  .rail-btn {
+    display: none;
+  }
+}
+.skip-link {
+  position: fixed;
+  left: -9999px;
+  top: 8px;
+  z-index: 50;
+  padding: 10px 16px;
+  background: #000;
+  color: #fff;
+  border: 3px solid #f5c36a;
+  font-family: Oswald, Impact, sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.skip-link:focus {
+  left: 8px;
+}
+.skip-intro #intro {
+  display: none;
+}
+.skip-intro .photo img {
+  animation-delay: 0s;
 }
 dialog {
   padding: 0;

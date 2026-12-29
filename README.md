@@ -10,4 +10,4 @@ Open `http://localhost:8000`.
 
 - **Content:** edit `content/projects.json` and `content/posts.json` (or connect `app.pagescms.org` using `.pages.yml`).
 - **Uploads:** uploaded banners and blog photos go in `assets/uploads/`.
-- **Music:** add a royalty-free `assets/theme.mp3` (the current copyrighted track is excluded by `.gitignore`).
+- **Music:** `assets/theme.mp3` — royalty-free track by [Jerome Chauvel](https://pixabay.com/users/abydos_music-27178115/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=182991) from [Pixabay](https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=182991).

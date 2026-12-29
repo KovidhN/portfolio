@@ -400,6 +400,8 @@ nav :focus-visible{outline-color:#f5c36a}
 .photo img{object-fit:contain;object-position:center bottom}
 .links{flex-wrap:wrap;overflow:visible;justify-content:center;gap:2px 18px}
 }
+.credit{padding:20px 92px 36px 5vw;font-size:0.9rem;border-top:2px solid}
+.credit p{margin:0}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

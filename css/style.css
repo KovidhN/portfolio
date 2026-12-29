@@ -376,9 +376,9 @@ body:has(dialog[open]) {
   overflow: hidden;
 }
 
-:root,:root.d{--d:0%;--bgd:0%;--topd:0%;--bg:color-mix(in oklab,#100f11 var(--bgd),#e9e7e1);--blue:color-mix(in oklab,#374a8c var(--d),#4a64b8);--gold:color-mix(in oklab,#b98a35 var(--d),#f5c36a);--fg:#111}
-:root.d{--fg:#eceae4}
-body{background:linear-gradient(color-mix(in oklab,#000 var(--topd),var(--bg)),var(--bg) 70%) fixed;transition:color .4s}
+:root,:root.d{--d:0%;--bgd:0%;--topd:0%;--bg:color-mix(in oklab,#100f11 var(--bgd),#e9e7e1);--blue:color-mix(in oklab,#374a8c var(--d),#4a64b8);--gold:color-mix(in oklab,#b98a35 var(--d),#f5c36a);--grid:rgba(74,100,184,.22);--fg:#111}
+:root.d{--grid:rgba(245,195,106,.2);--fg:#eceae4}
+body{background-image:linear-gradient(to right,var(--grid) 1px,transparent 1px),linear-gradient(to bottom,var(--grid) 1px,transparent 1px),linear-gradient(color-mix(in oklab,#000 var(--topd),var(--bg)),var(--bg) 70%);background-size:28px 28px,28px 28px,100% 100%;background-attachment:fixed;transition:color .4s}
 .band.blue{color:#fff}
 .band.gold{color:#111}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
